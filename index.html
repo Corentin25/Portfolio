@@ -23,6 +23,15 @@
   <meta name="twitter:description"
     content="Portfolio de Corentin Busi, intégrateur web et développeur Front-End basé près de Bourg-en-Bresse. Découvrez mes projets, mes compétences et mon parcours." />
   <meta name="twitter:image" content="https://corentin25.github.io/Portfolio/Images/preview-portfolio.webp" />
+
+  <script>
+    // Restaure l'adresse d'origine transmise par 404.html
+    const redirect = new URLSearchParams(window.location.search).get("redirect");
+
+    if (redirect?.startsWith("/")) {
+      window.history.replaceState(null, "", `/Portfolio${redirect}`);
+    }
+  </script>
 </head>
 
 <body>

@@ -1,18 +1,23 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 
 <head>
-    <meta charset="utf-8">
-    <title>Redirection...</title>
-    <script>
-        var path = window.location.pathname;
-        var repoName = "/Portfolio";
-        var newUrl = repoName + "/#" + path.replace(repoName, "");
-        window.location.replace(newUrl);
-    </script>
+  <meta charset="UTF-8" />
+  <title>Redirection…</title>
+  <script>
+    // Transmet l'adresse demandée à index.html, qui la restaure
+    const base = "/Portfolio";
+    const { pathname, search, hash } = window.location;
+    const requestedPath = pathname.slice(base.length) + search + hash;
+
+    window.location.replace(`${base}/?redirect=${encodeURIComponent(requestedPath)}`);
+  </script>
 </head>
 
 <body>
+  <noscript>
+    <p>Page introuvable. <a href="/Portfolio/">Retour à l'accueil</a></p>
+  </noscript>
 </body>
 
 </html>
