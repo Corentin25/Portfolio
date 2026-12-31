@@ -1,6 +1,9 @@
+import { RotatingWord } from "../../components/effects/RotatingWord/RotatingWord";
 import { Button } from "../../components/ui/Button/Button";
 import { Icon } from "../../components/ui/Icon/Icon";
 import styles from "./Hero.module.css";
+
+const QUALITIES = ["fluides.", "modernes.", "accessibles.", "performantes."];
 
 export const Hero = () => {
   return (
@@ -20,7 +23,13 @@ export const Hero = () => {
           </h1>
 
           <p className={`fade-up ${styles.lead}`}>
-            Je code des interfaces <em className={styles.accent}>fluides.</em>
+            <span className="visually-hidden">
+              Je code des interfaces fluides, modernes, accessibles et
+              performantes.
+            </span>
+            <span aria-hidden="true">
+              Je code des interfaces <RotatingWord words={QUALITIES} />
+            </span>
           </p>
 
           <p className={`fade-up ${styles.text}`}>

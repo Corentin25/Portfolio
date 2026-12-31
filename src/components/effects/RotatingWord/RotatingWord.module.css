@@ -1,0 +1,32 @@
+/* Fenêtre qui ne laisse voir qu'un seul mot */
+.window {
+  --word-height: 1.2em;
+
+  display: inline-block;
+  height: var(--word-height);
+  margin-left: -0.08em;
+  overflow: hidden;
+  vertical-align: bottom;
+  line-height: var(--word-height);
+}
+
+/* Pile de mots, décalée d'une hauteur de mot à chaque changement */
+.stack {
+  display: block;
+  transform: translateY(calc(var(--index) * var(--word-height) * -1));
+  transition: transform 0.6s cubic-bezier(0.7, 0, 0.2, 1);
+}
+
+/* Retour au premier mot sans glissement */
+.instant {
+  transition: none;
+}
+
+.word {
+  display: block;
+  height: var(--word-height);
+  /* Évite de couper les bords inclinés de l'italique */
+  padding-inline: 0.08em;
+  color: var(--color-accent);
+  font-style: italic;
+}
