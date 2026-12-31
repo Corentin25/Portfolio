@@ -66,29 +66,7 @@
   color: var(--color-text);
 }
 
-/* Bouton « Disponible » */
-
-.cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  min-height: 44px;
-  padding: 0 20px;
-  border-radius: var(--radius-pill);
-  background-color: var(--color-accent);
-  color: var(--color-on-accent);
-  font-size: 0.9375rem;
-  font-weight: 600;
-  text-decoration: none;
-  transition:
-    transform var(--duration-fast) var(--ease-out),
-    box-shadow var(--duration-fast);
-}
-
-.cta:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 12px 32px -8px var(--color-accent);
-}
+/* Point du bouton « Disponible » */
 
 .dot {
   position: relative;

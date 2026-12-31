@@ -1,0 +1,70 @@
+.hero {
+  overflow: hidden;
+  background-image: radial-gradient(
+    circle,
+    var(--color-dots) 1px,
+    transparent 1.2px
+  );
+  background-size: 28px 28px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 48px;
+  align-items: center;
+  padding-block: 96px 112px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.accent {
+  color: var(--color-accent);
+}
+
+/* --delay décale chaque apparition (voir .fade-up) */
+
+.label {
+  --delay: 0.1s;
+
+  color: var(--color-text-muted);
+  font-family: var(--font-code);
+  font-size: 0.8125rem;
+  letter-spacing: 0.5px;
+}
+
+.lead {
+  --delay: 0.55s;
+
+  font-family: var(--font-title);
+  font-size: var(--text-lead);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.text {
+  --delay: 0.7s;
+
+  max-width: 520px;
+  color: var(--color-text-muted);
+  font-size: 1.125rem;
+}
+
+.actions {
+  --delay: 0.85s;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+    padding-block: 64px 80px;
+  }
+}

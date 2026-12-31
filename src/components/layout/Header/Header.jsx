@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
+import { Button } from "../../ui/Button/Button";
 import styles from "./Header.module.css";
 
 const NAV_LINKS = [
@@ -82,10 +83,15 @@ export const Header = () => {
         </ul>
       </nav>
 
-      <Link to="/#contact" className={styles.cta} onClick={closeMenu}>
+      <Button
+        to="/#contact"
+        size="small"
+        className={styles.cta}
+        onClick={closeMenu}
+      >
         <span className={styles.dot} aria-hidden="true" />
         Disponible
-      </Link>
+      </Button>
     </header>
   );
 };
