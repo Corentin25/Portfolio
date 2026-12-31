@@ -1,0 +1,67 @@
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes glitch {
+  0%,
+  86%,
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+  88% {
+    opacity: 0.75;
+    transform: translateX(-4px) skewX(-8deg);
+  }
+  90% {
+    opacity: 1;
+    transform: translateX(5px);
+  }
+  92% {
+    opacity: 0.85;
+    transform: translateX(-2px) skewX(6deg);
+  }
+  94% {
+    transform: none;
+  }
+}
+
+/* Apparition au chargement, décalable avec --delay */
+.fade-up {
+  animation: fade-up var(--duration-reveal) var(--ease-out) var(--delay, 0s) both;
+}
+
+.glitch {
+  animation: glitch 3.5s steps(1) infinite;
+}
+
+/* Apparition au scroll : sans support du navigateur, le contenu reste visible */
+@supports (animation-timeline: view()) {
+  .reveal {
+    animation: fade-up linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 60%;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
