@@ -113,3 +113,11 @@ button {
   white-space: nowrap;
   border: 0;
 }
+
+/* Largeur maximale et marges latérales communes aux sections */
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin-inline: auto;
+  padding-inline: var(--container-padding);
+}

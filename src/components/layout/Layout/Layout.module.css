@@ -1,0 +1,8 @@
+.main {
+  flex-grow: 1;
+}
+
+/* Le contenu reçoit le focus par script, il n'est pas interactif */
+.main:focus {
+  outline: none;
+}
