@@ -1,4 +1,5 @@
 import { RotatingWord } from "../../components/effects/RotatingWord/RotatingWord";
+import { TypedTitle } from "../../components/effects/TypedTitle/TypedTitle";
 import { Button } from "../../components/ui/Button/Button";
 import { Icon } from "../../components/ui/Icon/Icon";
 import styles from "./Hero.module.css";
@@ -17,10 +18,7 @@ export const Hero = () => {
             Intégrateur web & développeur front-end — Bourg-en-Bresse, Ain
           </p>
 
-          <h1>
-            Corentin <br />
-            Busi<span className={styles.accent}>.</span>
-          </h1>
+          <TypedTitle />
 
           <p className={`fade-up ${styles.lead}`}>
             <span className="visually-hidden">

@@ -1,0 +1,26 @@
+/* Hauteur réservée : la page ne bouge pas pendant la frappe */
+.line {
+  display: block;
+  height: 1em;
+  white-space: nowrap;
+}
+
+.dot {
+  color: var(--color-accent);
+}
+
+/* Trait fin posé sur la ligne de base du texte */
+.cursor {
+  position: absolute;
+  width: 0.5em;
+  height: 0.035em;
+  margin: 0.84em 0 0 0.06em;
+  background-color: var(--color-accent);
+  animation: blink 0.9s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
