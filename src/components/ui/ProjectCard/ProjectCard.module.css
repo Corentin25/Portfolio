@@ -1,0 +1,158 @@
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card-lg);
+  background-color: var(--color-surface);
+  transition:
+    border-color 0.3s,
+    transform 0.4s var(--ease-out);
+}
+
+.card:hover {
+  border-color: var(--color-accent);
+  transform: translateY(-4px);
+}
+
+/* Illustration */
+
+.illustration {
+  height: 340px;
+  overflow: hidden;
+  border-radius: calc(var(--radius-card-lg) - 1px)
+    calc(var(--radius-card-lg) - 1px) 0 0;
+  background-color: var(--color-bg-alt);
+}
+
+.illustration img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s var(--ease-out);
+}
+
+.card:hover .illustration img {
+  transform: scale(1.05);
+}
+
+/* Contenu */
+
+.content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: 14px;
+  padding: 28px;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+/* Le type s'affiche au-dessus du titre, mais se lit après lui */
+.titles {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 8px;
+}
+
+.kind {
+  color: var(--color-text-muted);
+  font-family: var(--font-code);
+  font-size: 0.75rem;
+}
+
+.title {
+  font-size: 1.75rem;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.link {
+  text-decoration: none;
+}
+
+/* Étend la zone cliquable du lien à toute la carte */
+.link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-card-lg);
+}
+
+.link:focus-visible {
+  outline: none;
+}
+
+.link:focus-visible::after {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+.arrow {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: 50%;
+  transition:
+    background-color 0.3s,
+    color 0.3s;
+}
+
+.arrow svg {
+  transition: transform 0.3s var(--ease-out);
+}
+
+.card:hover .arrow {
+  background-color: var(--color-accent);
+  color: var(--color-on-accent);
+}
+
+.card:hover .arrow svg {
+  transform: translate(3px, -3px);
+}
+
+.description {
+  color: var(--color-text-muted);
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: auto 0 0;
+  padding: 6px 0 0;
+  list-style: none;
+}
+
+.tag {
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-tag);
+  color: var(--color-text-soft);
+  font-family: var(--font-code);
+  font-size: 0.75rem;
+}
+
+@media (max-width: 900px) {
+  .illustration {
+    height: auto;
+    max-height: 340px;
+    aspect-ratio: 2 / 1;
+  }
+
+  .content {
+    padding: 24px;
+  }
+}
