@@ -1,7 +1,15 @@
+import { useState } from "react";
+import { Chip } from "../../components/ui/Chip/Chip";
 import { ProjectCard } from "../../components/ui/ProjectCard/ProjectCard";
 import { SectionHeading } from "../../components/ui/SectionHeading/SectionHeading";
 import data from "../../data/portfolioData.json";
 import styles from "./Projects.module.css";
+
+const FILTERS = [
+  { id: "all", label: "Tous" },
+  { id: "react", label: "React" },
+  { id: "wordpress", label: "WordPress" },
+];
 
 // Largeur de chaque carte (sur 6 colonnes) selon le nombre de cartes
 const LAYOUTS = {
@@ -12,7 +20,11 @@ const LAYOUTS = {
 };
 
 export const Projects = () => {
-  const projects = data.projects;
+  const [activeFilter, setActiveFilter] = useState("all");
+
+  const projects = data.projects.filter(
+    (project) => activeFilter === "all" || project.category === activeFilter,
+  );
   const spans = LAYOUTS[projects.length] ?? [];
 
   return (
@@ -21,7 +33,27 @@ export const Projects = () => {
         <SectionHeading label="01 — Réalisations">
           Projets sélectionnés
         </SectionHeading>
+
+        <div
+          className={styles.filters}
+          role="group"
+          aria-label="Filtrer les projets"
+        >
+          {FILTERS.map(({ id, label }) => (
+            <Chip
+              key={id}
+              isActive={activeFilter === id}
+              onClick={() => setActiveFilter(id)}
+            >
+              {label}
+            </Chip>
+          ))}
+        </div>
       </div>
+
+      <p className="visually-hidden" role="status">
+        {projects.length} {projects.length > 1 ? "projets affichés" : "projet affiché"}
+      </p>
 
       <ul className={styles.grid}>
         {projects.map((project, index) => (
