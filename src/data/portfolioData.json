@@ -3,10 +3,26 @@
     {
       "id": "follow-me",
       "title": "Follow Me (Around the world)",
+      "category": "react",
+      "kind": "Projet personnel · Application web",
+      "shortDesc": "Un planificateur de voyages express : un itinéraire généré jour par jour, à explorer sur une carte interactive et à réorganiser.",
+      "tags": [
+        "React",
+        "Leaflet",
+        "API Gemini"
+      ],
+      "cardIllustration": "Images/cartes/follow-me.svg",
+      "coverImage": "Images/Follow-Me-Around-The-World.webp",
+      "coverAlt": "Logo Follow Me, Around the world, entouré d'une orbite en pointillés suivie par un avion, sur un ciel étoilé",
       "introText": "Follow Me est un planificateur de voyages express : à partir d'une destination, d'une durée, d'un rayon d'exploration et de quelques envies, l'application génère un itinéraire jour par jour, affiché sur une carte interactive.",
       "githubLink": "https://github.com/Corentin25/Follow-Me-Around-the-world",
       "websiteLink": "https://corentin25.github.io/Follow-Me-Around-the-world/",
-      "coverImage": "./Images/Follow-Me-Around-The-World.webp",
+      "meta": {
+        "type": "Projet personnel",
+        "role": "Conception & supervision",
+        "stack": "React · Leaflet · Gemini",
+        "data": "Itinéraires au format JSON"
+      },
       "details": [
         {
           "label": "Contexte",
@@ -22,7 +38,7 @@
         },
         {
           "label": "Compétences développées",
-          "content": "Ce projet m'a surtout appris à piloter une réalisation de bout en bout : peaufiner les détails d'une première maquette jusqu'au résultat voulu, puis superviser et valider chaque étape, de la page d'accueil à la mise en ligne."
+          "content": "Le code a été réalisé en grande partie avec l'aide de l'IA : mon rôle a été de peaufiner la maquette jusqu'au résultat voulu, puis de superviser et valider chaque étape, de la page d'accueil à la mise en ligne."
         },
         {
           "label": "Résultats et impact",
@@ -35,45 +51,27 @@
       ]
     },
     {
-      "id": "these-are-my-games",
-      "title": "These Are My Games",
-      "introText": "Développé à titre personnel, These Are My Games est une application web moderne de gestion de jeux vidéo qui m'a permis de concevoir un tableau de bord interactif en me concentrant sur l'expérience utilisateur et la persistance locale des données.",
-      "githubLink": "https://github.com/Corentin25/These-Are-My-Games.git",
-      "websiteLink": "https://corentin25.github.io/These-Are-My-Games/",
-      "coverImage": "./Images/Tamg.webp",
-      "details": [
-        {
-          "label": "Contexte",
-          "content": "Le projet est né du besoin de créer un espace centralisé et personnalisé pour permettre aux joueurs de recenser, suivre et noter leur collection de jeux vidéo de manière intuitive."
-        },
-        {
-          "label": "Objectifs",
-          "content": "L'enjeu principal était de concevoir un prototype d'application fonctionnel à 100 % côté Front-end, capable de gérer de manière autonome la sauvegarde des données et le téléversement des images."
-        },
-        {
-          "label": "Stack technique",
-          "content": "L'interface a été entièrement développée avec React, tandis que le Local Storage et l'API Cloudinary ont été privilégiés pour assurer efficacement le stockage des fiches et la persistance des images."
-        },
-        {
-          "label": "Compétences développées",
-          "content": "J'ai renforcé ma capacité à interagir de manière asynchrone avec une API cloud tierce (Unsigned Uploads) et à structurer un cycle de vie complet de données en React (opérations CRUD)."
-        },
-        {
-          "label": "Résultats et impact",
-          "content": "L'application dispose désormais d'un parcours fluide, avec une bibliothèque de jeux persistante, un affichage d'images instantané, le tout étant entièrement adaptatif et fonctionnel sur mobile."
-        },
-        {
-          "label": "Perspectives d'amélioration",
-          "content": "Une prochaine évolution logique serait de connecter l'application à un véritable back-end Node.js/Express ou d'implémenter un système de tri et de filtrage avancé par plateforme ou statut."
-        }
-      ]
-    },
-    {
       "id": "corentin-busi-dev",
-      "title": "Corentin Busi - Développeur Web",
+      "title": "Corentin Busi — Dév. Web",
+      "category": "wordpress",
+      "kind": "Site vitrine · CMS",
+      "shortDesc": "Mon site vitrine WordPress, de l'hébergement à la mise en ligne : webdesign, SEO, sécurité et RGPD.",
+      "tags": [
+        "WordPress",
+        "Elementor",
+        "Yoast"
+      ],
+      "cardIllustration": "Images/cartes/corentin-busi-dev.svg",
+      "coverImage": "Images/Corentin-Busi-Developpeur-Web.webp",
+      "coverAlt": "Page d'accueil du site Corentin Busi, développeur web, en grandes lettres blanches et orange sur un dégradé violet",
       "introText": "Réalisé en toute autonomie, mon site portfolio sous WordPress est une vitrine professionnelle conçue pour démontrer mes compétences en intégration de CMS, en gestion d'infrastructure web et en optimisation globale de plateformes destinées à des clients.",
       "websiteLink": "https://corentinbusi.com/",
-      "coverImage": "./Images/Corentin-Busi-Developpeur-Web.webp",
+      "meta": {
+        "type": "Site vitrine",
+        "role": "Webdesign & intégration",
+        "stack": "WordPress · Elementor",
+        "data": "Google Site Kit · RGPD"
+      },
       "details": [
         {
           "label": "Contexte",
@@ -102,12 +100,78 @@
       ]
     },
     {
+      "id": "these-are-my-games",
+      "title": "These Are My Games",
+      "category": "react",
+      "kind": "Projet personnel · Application web",
+      "shortDesc": "Un tableau de bord pour recenser, suivre et noter sa collection de jeux vidéo, avec sauvegarde locale et envoi d'images.",
+      "tags": [
+        "React",
+        "Local Storage",
+        "Cloudinary"
+      ],
+      "cardIllustration": "Images/cartes/these-are-my-games.svg",
+      "coverImage": "Images/Tamg.webp",
+      "coverAlt": "Logo These Are My Games en blanc sur un fond bleu",
+      "introText": "Développé à titre personnel, These Are My Games est une application web moderne de gestion de jeux vidéo qui m'a permis de concevoir un tableau de bord interactif en me concentrant sur l'expérience utilisateur et la persistance locale des données.",
+      "githubLink": "https://github.com/Corentin25/These-Are-My-Games.git",
+      "websiteLink": "https://corentin25.github.io/These-Are-My-Games/",
+      "meta": {
+        "type": "Projet personnel",
+        "role": "Conception & dév. front-end",
+        "stack": "React · Cloudinary",
+        "data": "Local Storage · CRUD"
+      },
+      "details": [
+        {
+          "label": "Contexte",
+          "content": "Le projet est né du besoin de créer un espace centralisé et personnalisé pour permettre aux joueurs de recenser, suivre et noter leur collection de jeux vidéo de manière intuitive."
+        },
+        {
+          "label": "Objectifs",
+          "content": "L'enjeu principal était de concevoir un prototype d'application fonctionnel à 100 % côté Front-end, capable de gérer de manière autonome la sauvegarde des données et le téléversement des images."
+        },
+        {
+          "label": "Stack technique",
+          "content": "L'interface a été entièrement développée avec React, tandis que le Local Storage et l'API Cloudinary ont été privilégiés pour assurer efficacement le stockage des fiches et la persistance des images."
+        },
+        {
+          "label": "Compétences développées",
+          "content": "J'ai renforcé ma capacité à interagir de manière asynchrone avec une API cloud tierce (Unsigned Uploads) et à structurer un cycle de vie complet de données en React (opérations CRUD)."
+        },
+        {
+          "label": "Résultats et impact",
+          "content": "L'application dispose désormais d'un parcours fluide, avec une bibliothèque de jeux persistante, un affichage d'images instantané, le tout étant entièrement adaptatif et fonctionnel sur mobile."
+        },
+        {
+          "label": "Perspectives d'amélioration",
+          "content": "Une prochaine évolution logique serait de connecter l'application à un véritable back-end Node.js/Express ou d'implémenter un système de tri et de filtrage avancé par plateforme ou statut."
+        }
+      ]
+    },
+    {
       "id": "to-do-list",
       "title": "To-Do-List",
+      "category": "react",
+      "kind": "Projet personnel · SPA",
+      "shortDesc": "Une application de gestion de tâches pour consolider les fondamentaux de React : composants, props et état.",
+      "tags": [
+        "React",
+        "JavaScript",
+        "CSS"
+      ],
+      "cardIllustration": "Images/cartes/to-do-list.svg",
+      "coverImage": "Images/To-Do-List.webp",
+      "coverAlt": "Application To-Do-List avec un champ d'ajout et deux tâches, dont une terminée",
       "introText": "Développée en tant que projet personnel, cette application de gestion de tâches a été conçue pour consolider mes acquis fondamentaux. Elle illustre parfaitement ma volonté d'expérimenter de manière autonome les technologies front-end.",
       "githubLink": "https://github.com/Corentin25/To-Do-List.git",
       "websiteLink": "https://corentin25.github.io/To-Do-List/",
-      "coverImage": "./Images/To-Do-List.webp",
+      "meta": {
+        "type": "Projet personnel",
+        "role": "Dév. front-end",
+        "stack": "React · CSS",
+        "data": "Local Storage"
+      },
       "details": [
         {
           "label": "Contexte",
@@ -132,39 +196,6 @@
         {
           "label": "Perspectives d'amélioration",
           "content": "L'implémentation d'un système de catégorisation des tâches contribuerait à une excellente évolution future de l’application."
-        }
-      ]
-    },
-    {
-      "id": "nina-carducci",
-      "title": "Nina Carducci",
-      "introText": "Réalisé lors de mon parcours chez OpenClassrooms, ce projet consistait à optimiser le portfolio en ligne de la photographe Nina Carducci. L'objectif était d'améliorer significativement les performances globales du site, son accessibilité ainsi que son SEO.",
-      "githubLink": "https://github.com/Corentin25/Nina-Carducci.git",
-      "coverImage": "./Images/Nina-Carducci.webp",
-      "details": [
-        {
-          "label": "Contexte",
-          "content": "Nina Carducci disposait d'un site web visuellement attrayant, mais qui souffrait de temps de chargement trop longs et d'un manque de visibilité sur les moteurs de recherche."
-        },
-        {
-          "label": "Objectifs",
-          "content": "La mission consistait à réaliser un audit complet du site puis appliquer des optimisations techniques ciblées pour booster le SEO local, l'accessibilité et la rapidité d'affichage."
-        },
-        {
-          "label": "Stack technique",
-          "content": "L'audit a été réalisé à l'aide d'outils comme Lighthouse et Wave, suivi d'interventions directes sur le code HTML/CSS, l'intégration de balises sémantiques et l'optimisation des assets graphiques."
-        },
-        {
-          "label": "Compétences développées",
-          "content": "J'ai acquis une solide méthodologie en optimisation des performances web (minification, redimensionnement d'images) et en référencement naturel (intégration de microdonnées Schema.org)."
-        },
-        {
-          "label": "Résultats et impact",
-          "content": "Les scores Lighthouse ont été drastiquement augmentés pour atteindre les standards d'excellence, offrant ainsi une navigation parfaitement fluide et un positionnement optimal sur les requêtes locales."
-        },
-        {
-          "label": "Perspectives d'amélioration",
-          "content": "La mise en place d'un système d'intégration continue (CI/CD) permettrait d'automatiser les tests de performance à chaque nouvelle mise à jour du portfolio par la cliente."
         }
       ]
     }
