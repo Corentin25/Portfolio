@@ -1,6 +1,40 @@
 {
   "projects": [
     {
+      "id": "follow-me",
+      "title": "Follow Me (Around the world)",
+      "introText": "Follow Me est un planificateur de voyages express : à partir d'une destination, d'une durée, d'un rayon d'exploration et de quelques envies, l'application génère un itinéraire jour par jour, affiché sur une carte interactive.",
+      "githubLink": "https://github.com/Corentin25/Follow-Me-Around-the-world",
+      "websiteLink": "https://corentin25.github.io/Follow-Me-Around-the-world/",
+      "coverImage": "./Images/Follow-Me-Around-The-World.webp",
+      "details": [
+        {
+          "label": "Contexte",
+          "content": "J'ai lancé ce projet personnel pour créer une application web moderne autour des nouvelles technologies, et en particulier de l'intelligence artificielle, ici au service de la préparation d'un voyage."
+        },
+        {
+          "label": "Objectifs",
+          "content": "L'enjeu était de proposer un parcours simple, du formulaire en quatre étapes à l'itinéraire détaillé, puis de laisser l'utilisateur l'adapter : réorganiser ses journées, en supprimer ou exporter le résultat en PDF."
+        },
+        {
+          "label": "Stack technique",
+          "content": "L'interface repose sur React et Vite, avec des CSS Modules. L'API Gemini génère les itinéraires, Leaflet et OpenStreetMap affichent la carte, et dnd kit gère le glisser-déposer. Des tests Vitest sont lancés avant chaque mise en ligne."
+        },
+        {
+          "label": "Compétences développées",
+          "content": "Ce projet m'a surtout appris à piloter une réalisation de bout en bout : peaufiner les détails d'une première maquette jusqu'au résultat voulu, puis superviser et valider chaque étape, de la page d'accueil à la mise en ligne."
+        },
+        {
+          "label": "Résultats et impact",
+          "content": "L'application est en ligne et s'adapte aux ordinateurs, tablettes et smartphones. Un mode démo permet de la découvrir sans clé API, et la navigation au clavier comme la réduction des animations sont prises en charge."
+        },
+        {
+          "label": "Perspectives d'amélioration",
+          "content": "Une prochaine évolution serait d'ajouter un serveur intermédiaire, pour que chacun puisse générer un itinéraire sans fournir sa propre clé API, ou de permettre l'enregistrement de plusieurs voyages."
+        }
+      ]
+    },
+    {
       "id": "these-are-my-games",
       "title": "These Are My Games",
       "introText": "Développé à titre personnel, These Are My Games est une application web moderne de gestion de jeux vidéo qui m'a permis de concevoir un tableau de bord interactif en me concentrant sur l'expérience utilisateur et la persistance locale des données.",
