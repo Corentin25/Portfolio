@@ -26,7 +26,8 @@
   color: var(--color-accent);
 }
 
-/* --delay décale chaque apparition (voir .fade-up) */
+/* --delay décale chaque apparition (voir .fade-up).
+   .text s'affiche sans attendre : c'est le plus gros texte, il compte pour le LCP. */
 
 .label {
   --delay: 0.1s;
@@ -47,8 +48,6 @@
 }
 
 .text {
-  --delay: 0.7s;
-
   max-width: 520px;
   color: var(--color-text-muted);
   font-size: 1.125rem;

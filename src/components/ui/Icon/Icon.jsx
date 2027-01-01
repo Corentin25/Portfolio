@@ -2,6 +2,7 @@ const PATHS = {
   arrowUp: "M12 19V5M5 12l7-7 7 7",
   arrowDown: "M12 5v14M5 12l7 7 7-7",
   arrowUpRight: "M7 17L17 7M8 7h9v9",
+  star: "M12 2v20M2 12h20M5 5l14 14M19 5L5 19",
 };
 
 export const Icon = ({ name, size = 18, className }) => {

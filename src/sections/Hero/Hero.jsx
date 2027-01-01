@@ -31,7 +31,7 @@ export const Hero = () => {
             </span>
           </p>
 
-          <p className={`fade-up ${styles.text}`}>
+          <p className={styles.text}>
             Ancien chargé de projet web et graphiste, j'allie aujourd'hui la
             rigueur du code à ma passion du design — avec React, JavaScript et
             WordPress.

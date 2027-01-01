@@ -162,41 +162,16 @@
     }
   ],
   "skills": [
-    {
-      "id": "html",
-      "name": "HTML5",
-      "src": "./Images/HTML5.webp"
-    },
-    {
-      "id": "css",
-      "name": "CSS3",
-      "src": "./Images/CSS3.webp"
-    },
-    {
-      "id": "js",
-      "name": "JavaScript",
-      "src": "./Images/JavaScript.webp"
-    },
-    {
-      "id": "react",
-      "name": "React JS",
-      "src": "./Images/React-JS.webp"
-    },
-    {
-      "id": "redux",
-      "name": "Redux",
-      "src": "./Images/Redux.webp"
-    },
-    {
-      "id": "wordpress",
-      "name": "Wordpress",
-      "src": "./Images/Wordpress.webp"
-    },
-    {
-      "id": "elementor",
-      "name": "Elementor",
-      "src": "./Images/Elementor.webp"
-    }
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "React",
+    "Redux",
+    "WordPress",
+    "Elementor",
+    "Accessibilité",
+    "SEO",
+    "Performance"
   ],
   "allReferences": [
     {

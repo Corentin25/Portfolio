@@ -173,6 +173,11 @@
     display: none;
     flex-direction: column;
     gap: 0;
+    /* Hauteur de l'écran moins celle du header */
+    max-height: calc(100vh - 81px);
+    max-height: calc(100dvh - 81px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
     padding: 8px var(--container-padding) 16px;
     border-bottom: 1px solid var(--color-line);
     background-color: var(--color-bg);
