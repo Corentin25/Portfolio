@@ -1,3 +1,4 @@
+import { Laptop3D } from "../../components/effects/Laptop3D/Laptop3D";
 import { RotatingWord } from "../../components/effects/RotatingWord/RotatingWord";
 import { TypedTitle } from "../../components/effects/TypedTitle/TypedTitle";
 import { Button } from "../../components/ui/Button/Button";
@@ -46,6 +47,10 @@ export const Hero = () => {
               <Icon name="arrowUpRight" size={16} />
             </Button>
           </div>
+        </div>
+
+        <div className={`fade-up ${styles.visual}`}>
+          <Laptop3D screenText="</>" />
         </div>
       </div>
     </section>
