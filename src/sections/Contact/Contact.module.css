@@ -1,0 +1,44 @@
+.contact {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 72px;
+  align-items: start;
+  padding-block: 128px 96px;
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.intro h2 {
+  font-size: var(--text-contact);
+  letter-spacing: -0.045em;
+  line-height: 0.95;
+}
+
+.accent {
+  color: var(--color-accent);
+}
+
+.text {
+  max-width: 440px;
+  color: var(--color-text-muted);
+  font-size: 1.125rem;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+@media (max-width: 900px) {
+  .contact {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 56px;
+    padding-block: 72px;
+  }
+}

@@ -1,0 +1,7 @@
+/* Occupe toute la ligne sous les boutons */
+.status {
+  flex-basis: 100%;
+  min-height: 1.6em;
+  color: var(--color-accent);
+  font-size: 0.9375rem;
+}

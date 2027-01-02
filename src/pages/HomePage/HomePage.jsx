@@ -1,4 +1,5 @@
 import { About } from "../../sections/About/About";
+import { Contact } from "../../sections/Contact/Contact";
 import { Hero } from "../../sections/Hero/Hero";
 import { Projects } from "../../sections/Projects/Projects";
 import { SkillsMarquee } from "../../sections/SkillsMarquee/SkillsMarquee";
@@ -13,6 +14,7 @@ export const HomePage = () => {
       <Projects />
       <About />
       <Testimonials />
+      <Contact />
     </>
   );
 };
