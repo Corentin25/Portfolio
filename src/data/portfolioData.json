@@ -227,6 +227,23 @@
         "title": "Développeur front-end junior",
         "text": "Je cherche une équipe à taille humaine où évoluer, en apportant ma motivation et ma rigueur à chaque projet."
       }
+    ],
+    "strengths": [
+      {
+        "icon": "accessibility",
+        "title": "Accessibilité",
+        "text": "Des interfaces pensées pour tous : sémantique, contrastes, navigation clavier."
+      },
+      {
+        "icon": "lightning",
+        "title": "Performance",
+        "text": "Audits Lighthouse, images optimisées, minification : des sites qui chargent vite."
+      },
+      {
+        "icon": "search",
+        "title": "SEO",
+        "text": "Balisage sémantique et microdonnées Schema.org pour gagner en visibilité."
+      }
     ]
   },
   "skills": [

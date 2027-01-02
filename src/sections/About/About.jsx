@@ -4,7 +4,7 @@ import data from "../../data/portfolioData.json";
 import styles from "./About.module.css";
 
 export const About = () => {
-  const { approach, diploma, timeline } = data.about;
+  const { approach, diploma, timeline, strengths } = data.about;
 
   return (
     <section id="parcours" className={`container ${styles.about}`}>
@@ -43,6 +43,16 @@ export const About = () => {
           ))}
         </ol>
       </div>
+
+      <ul className={styles.strengths}>
+        {strengths.map(({ icon, title, text }) => (
+          <li key={title} className={`reveal ${styles.strength}`}>
+            <Icon name={icon} size={28} className={styles.strengthIcon} />
+            <h3 className={styles.strengthTitle}>{title}</h3>
+            <p className={styles.strengthText}>{text}</p>
+          </li>
+        ))}
+      </ul>
     </section>
   );
 };

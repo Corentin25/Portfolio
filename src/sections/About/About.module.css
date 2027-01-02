@@ -117,6 +117,41 @@
   color: var(--color-text-muted);
 }
 
+/* Points forts */
+
+.strengths {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin: 88px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.strength {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 32px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background-color: var(--color-surface);
+}
+
+.strengthIcon {
+  color: var(--color-accent);
+}
+
+.strengthTitle {
+  font-size: 1.375rem;
+}
+
+.strengthText {
+  color: var(--color-text-muted);
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
 @media (max-width: 900px) {
   .about {
     padding-block: 64px;
@@ -129,5 +164,10 @@
 
   .intro {
     position: static;
+  }
+
+  .strengths {
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: 72px;
   }
 }
