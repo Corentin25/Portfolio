@@ -1,0 +1,70 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 32px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card-lg);
+  background-color: var(--color-surface);
+}
+
+.hint {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
+
+.consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+/* Espace avant le lien qui suit */
+.consent label {
+  margin-right: 8px;
+}
+
+.checkbox {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  margin: 0;
+  accent-color: var(--color-accent);
+}
+
+.privacyLink {
+  display: inline-block;
+  padding-block: 6px;
+  color: var(--color-text-soft);
+}
+
+.privacyLink:hover {
+  color: var(--color-accent);
+}
+
+.error {
+  color: var(--color-error);
+}
+
+.status {
+  padding: 14px 18px;
+  border: 1px solid var(--color-field-border);
+  border-radius: var(--radius-field);
+  font-size: 0.9375rem;
+}
+
+/* Reste dans la page pour les lecteurs d'écran, sans cadre visible */
+.status:empty {
+  margin-top: -18px;
+  padding: 0;
+  border: 0;
+}
+
+@media (max-width: 900px) {
+  .form {
+    padding: 24px;
+  }
+}

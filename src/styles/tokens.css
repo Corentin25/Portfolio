@@ -26,6 +26,10 @@
   --color-accent: #c8f031;
   --color-on-accent: #0b0b0d;
 
+  /* Formulaire */
+  --color-field-border: #6e6e76;
+  --color-error: #ff8a80;
+
   /* Section claire */
   --color-light-bg: #f3f1ec;
   --color-light-text: #0b0b0d;
@@ -53,6 +57,8 @@
   --container-width: 1280px;
   --container-padding: 40px;
   --header-padding: 32px;
+  --header-height: 81px;
+  --footer-height: 85px;
   --section-space: clamp(96px, 9vw, 128px);
 
   /* Rayons */

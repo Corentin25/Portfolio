@@ -2,6 +2,7 @@ import { Button } from "../../components/ui/Button/Button";
 import { Icon } from "../../components/ui/Icon/Icon";
 import { SectionHeading } from "../../components/ui/SectionHeading/SectionHeading";
 import { ShareButton } from "../../components/ui/ShareButton/ShareButton";
+import { ContactForm } from "./ContactForm";
 import styles from "./Contact.module.css";
 
 export const Contact = () => {
@@ -38,6 +39,8 @@ export const Contact = () => {
           <ShareButton />
         </div>
       </div>
+
+      <ContactForm />
     </section>
   );
 };

@@ -153,8 +153,8 @@
     flex-direction: column;
     gap: 0;
     /* Hauteur de l'écran moins celle du header */
-    max-height: calc(100vh - 81px);
-    max-height: calc(100dvh - 81px);
+    max-height: calc(100vh - var(--header-height));
+    max-height: calc(100dvh - var(--header-height));
     overflow-y: auto;
     overscroll-behavior: contain;
     padding: 8px var(--container-padding) 16px;

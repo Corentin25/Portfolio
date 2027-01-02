@@ -3,7 +3,18 @@
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 72px;
   align-items: start;
-  padding-block: 128px 96px;
+  padding-block: 48px;
+}
+
+/* En bas de page, la section remplit l'écran au-dessus du footer.
+   Elle passe sous le header, d'où sa hauteur ajoutée en haut. */
+@media (min-width: 901px) {
+  .contact {
+    align-content: center;
+    min-height: calc(100svh - var(--footer-height));
+    padding-top: calc(var(--header-height) + 48px);
+    scroll-margin-top: -100px;
+  }
 }
 
 .intro {
