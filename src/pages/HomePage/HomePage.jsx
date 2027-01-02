@@ -2,6 +2,7 @@ import { About } from "../../sections/About/About";
 import { Hero } from "../../sections/Hero/Hero";
 import { Projects } from "../../sections/Projects/Projects";
 import { SkillsMarquee } from "../../sections/SkillsMarquee/SkillsMarquee";
+import { Testimonials } from "../../sections/Testimonials/Testimonials";
 
 export const HomePage = () => {
   return (
@@ -11,6 +12,7 @@ export const HomePage = () => {
       <SkillsMarquee />
       <Projects />
       <About />
+      <Testimonials />
     </>
   );
 };

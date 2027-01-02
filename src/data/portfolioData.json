@@ -262,17 +262,20 @@
     {
       "id": "mallette",
       "reference": "« Sa capacité d’adaptation et son enthousiasme l’ont rendu opérationnel et autonome rapidement. C’est avec beaucoup de professionnalisme et d’attention qu’il a assumé ses responsabilités et a réalisé chacune des missions qui lui ont été confiées. M. BUSI est une personne talentueuse avec qui travailler est un réel plaisir et que je vous recommande donc vivement. »",
-      "nameReferent": "Gisèle, Mallette (Canada)"
+      "name": "Gisèle",
+      "organization": "Mallette — Canada"
     },
     {
       "id": "local",
       "reference": "« M. Busi était très apprécié pour la qualité de son travail. Il s’est toujours montré intéressé à apprendre, à relever de nouveaux défis et à tester ses capacités et nous pouvons dire qu’il a relevé le défi avec compétence. M. Busi a fait preuve de professionnalisme dans l’exercice de ses fonctions ainsi que dans les relations avec ses collègues et supérieurs. Il est également une personne ponctuelle, et agréable à côtoyer. »",
-      "nameReferent": "Céline, Local.fr (France)"
+      "name": "Céline",
+      "organization": "Local.fr — France"
     },
     {
       "id": "drake",
       "reference": "« Corentin est une personne agréable avec qui travailler. Il est amical, respectueux et fait preuve d'une grande éthique de travail. Il a été un atout précieux pour notre équipe et a contribué de manière significative à l'atteinte des objectifs de notre client. Je n'ai aucune hésitation à recommander Corentin Busi. Je suis convaincu qu'il sera un atout pour toute organisation qui a la chance de le recruter »",
-      "nameReferent": "Loïc, Drake International (Canada)"
+      "name": "Loïc",
+      "organization": "Drake International — Canada"
     }
   ]
 }

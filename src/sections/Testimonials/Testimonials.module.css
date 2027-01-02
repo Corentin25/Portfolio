@@ -1,0 +1,202 @@
+.testimonials {
+  --focus-color: var(--color-light-text);
+  --label-color: var(--color-light-muted);
+
+  background-color: var(--color-light-bg);
+  color: var(--color-light-text);
+}
+
+.inner {
+  padding-block: 112px;
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 56px;
+}
+
+/* Compteur et flèches */
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.counter {
+  font-family: var(--font-code);
+  font-size: 0.875rem;
+}
+
+.arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  border: 1px solid var(--color-light-text);
+  border-radius: 50%;
+  background-color: transparent;
+  transition:
+    background-color var(--duration-fast),
+    color var(--duration-fast);
+}
+
+.arrowFilled {
+  background-color: var(--color-light-text);
+  color: var(--color-light-bg);
+}
+
+/* Sur écran tactile, le survol resterait affiché après un appui */
+@media (hover: hover) {
+  .arrow:hover {
+    background-color: var(--color-light-text);
+    color: var(--color-light-bg);
+  }
+
+  .arrowFilled:hover {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+  }
+}
+
+/* Avis */
+
+.content {
+  display: grid;
+  grid-template-columns: 80px minmax(0, 1fr);
+  gap: 32px;
+}
+
+.quoteMark {
+  width: 64px;
+  height: 64px;
+}
+
+/* Les avis sont superposés dans la même case : le plus long fixe la hauteur */
+.slides {
+  display: grid;
+}
+
+.slide {
+  grid-area: 1 / 1;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  min-width: 0;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.slideActive {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.4s;
+}
+
+.quote {
+  font-family: var(--font-title);
+  font-size: 1.875rem;
+  letter-spacing: -0.015em;
+  line-height: 1.35;
+  overflow-wrap: break-word;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.initial {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--color-light-text);
+  color: var(--color-accent);
+  font-family: var(--font-title);
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.name {
+  display: block;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.organization {
+  color: var(--color-light-muted);
+  font-size: 0.9375rem;
+}
+
+/* Indicateurs : zone cliquable de 44px autour d'une barre fine */
+
+.indicators {
+  grid-column: 2;
+  display: flex;
+  gap: 8px;
+}
+
+.indicator {
+  display: flex;
+  align-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background-color: transparent;
+}
+
+.indicator::before {
+  content: "";
+  width: 16px;
+  height: 4px;
+  border-radius: 4px;
+  background-color: var(--color-light-decor);
+  transition:
+    width 0.4s,
+    background-color 0.4s;
+}
+
+.indicator[aria-current="true"]::before {
+  width: 40px;
+  background-color: var(--color-light-text);
+}
+
+@media (max-width: 900px) {
+  .inner {
+    padding-block: 72px;
+  }
+
+  .header {
+    margin-bottom: 40px;
+  }
+
+  .content {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .quoteMark {
+    width: 48px;
+    height: 48px;
+  }
+
+  .quote {
+    font-size: 1.5rem;
+  }
+
+  .indicators {
+    grid-column: auto;
+  }
+}

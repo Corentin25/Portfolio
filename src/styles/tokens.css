@@ -30,6 +30,7 @@
   --color-light-bg: #f3f1ec;
   --color-light-text: #0b0b0d;
   --color-light-muted: #55554f;
+  --color-light-decor: #85827a;
 
   /* Décoratif uniquement, jamais pour du texte */
   --color-decor: #4a4a52;
