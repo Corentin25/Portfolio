@@ -33,6 +33,18 @@
   }
 }
 
+@keyframes pulse {
+  from {
+    opacity: 0.5;
+    transform: scale(1);
+  }
+  70%,
+  to {
+    opacity: 0;
+    transform: scale(3);
+  }
+}
+
 /* Apparition au chargement, décalable avec --delay */
 .fade-up {
   animation: fade-up var(--duration-reveal) var(--ease-out) var(--delay, 0s) both;
@@ -40,6 +52,16 @@
 
 .glitch {
   animation: glitch 3.5s steps(1) infinite;
+}
+
+/* Onde autour d'un point : l'élément doit être positionné */
+.pulse::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background-color: inherit;
+  animation: pulse 2s infinite;
 }
 
 /* Apparition au scroll : sans support du navigateur, le contenu reste visible */

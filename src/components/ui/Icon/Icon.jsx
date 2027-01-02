@@ -2,6 +2,7 @@ const PATHS = {
   arrowUp: "M12 19V5M5 12l7-7 7 7",
   arrowDown: "M12 5v14M5 12l7 7 7-7",
   arrowUpRight: "M7 17L17 7M8 7h9v9",
+  diploma: "M22 10L12 5 2 10l10 5 10-5zM6 12v5c3 2 9 2 12 0v-5",
   star: "M12 2v20M2 12h20M5 5l14 14M19 5L5 19",
 };
 

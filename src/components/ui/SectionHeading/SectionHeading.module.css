@@ -2,6 +2,8 @@
   display: flex;
   flex-direction: column;
   gap: 14px;
+  /* Autorise le titre à passer à la ligne quand la place manque */
+  min-width: 0;
 }
 
 .label {

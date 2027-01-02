@@ -89,7 +89,7 @@ export const Header = () => {
         className={styles.cta}
         onClick={closeMenu}
       >
-        <span className={styles.dot} aria-hidden="true" />
+        <span className={`pulse ${styles.dot}`} aria-hidden="true" />
         Disponible
       </Button>
     </header>

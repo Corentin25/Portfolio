@@ -200,32 +200,35 @@
       ]
     }
   ],
-  "aboutMe": [
-    {
-      "id": "Qui suis-je ?",
-      "text": "Je m’appelle Corentin, je suis Intégrateur web / Développeur front-End et je suis passionné par la création d'interfaces fluides, modernes et accessibles pour tous."
+  "about": {
+    "approach": "D'un naturel curieux, adaptable et rigoureux, je livre un code propre et maintenable, toujours centré sur l'expérience de l'utilisateur final.",
+    "diploma": {
+      "title": "Titre pro « Développeur Informatique »",
+      "details": "Niveau 5 (Bac+2) · Certification enregistrée au RNCP"
     },
-    {
-      "id": "Mon parcours",
-      "text": "J'ai débuté mon parcours en tant que Chargé de Projet Web, puis Graphiste, avant d'effectuer une reconversion professionnelle en tant qu'intégrateur web pour enfin allier la logique technique au quel je suis très attaché à ma passion du design."
-    },
-    {
-      "id": "Stack technique et expertise",
-      "text": "Durant ces dernières années, j’ai acquis la maîtrise de technologies Front-End tel que HTML, CSS, JavaScript ou encore React. Je possède également de bonnes conaissances sur le CMS Wordpress ainsi que sur l'accessibilité, les performances et le SEO d'un site."
-    },
-    {
-      "id": "Projets marquants et impact",
-      "text": "J'ai développé l'interface interactive d'une application de gestion de jeux vidéo (These Are My Games) en exploitant l'écosystème React, me permettant ainsi d'assurer une expérience utilisateur optimale et une persistance locale des données performante."
-    },
-    {
-      "id": "Mon approche",
-      "text": "D'un naturel curieux, adaptable et rigoureux, je livre un code propre et maintenable, toujours centré sur l'expérience de l'utilisateur final."
-    },
-    {
-      "id": "Projection et ambitions",
-      "text": "Mon objectif est d'intégrer une équipe à taille humaine en tant que développeur junior afin d'évoluer tout en apportant ma motivation et ma rigueur sur tous les projets qui me seront confiés."
-    }
-  ],
+    "timeline": [
+      {
+        "step": "Étape 01",
+        "title": "Chargé de projet web",
+        "text": "Mes débuts dans le web : piloter des projets, comprendre les besoins des clients et le cycle de vie d'un site."
+      },
+      {
+        "step": "Étape 02",
+        "title": "Graphiste",
+        "text": "Le design comme seconde langue : composition, typographie, couleurs — un œil que je garde dans chaque intégration."
+      },
+      {
+        "step": "Étape 03",
+        "title": "Reconversion — Intégrateur web",
+        "text": "9 mois de formation chez OpenClassrooms pour maîtriser HTML, CSS, JavaScript et React, validés par un titre professionnel."
+      },
+      {
+        "step": "Aujourd'hui",
+        "title": "Développeur front-end junior",
+        "text": "Je cherche une équipe à taille humaine où évoluer, en apportant ma motivation et ma rigueur à chaque projet."
+      }
+    ]
+  },
   "skills": [
     "HTML5",
     "CSS3",
